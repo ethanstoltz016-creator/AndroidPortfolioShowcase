@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_brand">#1E293B</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="accent_orange">#E67E22</color>
+
+    <color name="nav_drawer_bg">#222338</color>
+    <color name="nav_drawer_email_text">#E0E0E0</color>
+
+    <color name="scifi_bg">#181928</color>
+    <color name="scifi_title">#FFD700</color>
+
+    <color name="gradient_start">#2980B9</color>
+    <color name="gradient_end">#8E44AD</color>
+
+    <color name="button_gradient_start">#3498DB</color>
+    <color name="button_gradient_end">#9B59B6</color>
+
+    <color name="button_secondary_start">#E67E22</color>
+    <color name="button_secondary_end">#D35400</color>
+
+    <color name="card_bg">#181928</color>
+    <color name="card_stroke">#2E3048</color>
+    <color name="edittext_bg">#23253A</color>
+    <color name="edittext_stroke">#3D4060</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_hint">#E2E8F0</color>
+
+    <color name="game_win">#27AE60</color>
+    <color name="game_loss">#E74C3C</color>
+
+    <color name="background">#181928</color>
+    <color name="accents">#E67E22</color>
+    <color name="textboxes">#23253A</color>
+    <color name="buttons">#3498DB</color>
+</resources>

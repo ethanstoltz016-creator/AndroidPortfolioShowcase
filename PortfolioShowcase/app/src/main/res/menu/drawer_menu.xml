@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Home Dashboard"/>
+        <item
+            android:id="@+id/nav_guess_number"
+            android:icon="@android:drawable/ic_menu_help"
+            android:title="Guess the Number"/>
+        <item
+            android:id="@+id/nav_lan_scanner"
+            android:icon="@android:drawable/ic_menu_search"
+            android:title="Sci-Fi Name Generator"/>
+        <item
+            android:id="@+id/nav_lifecycle_demo"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Mad Libs"/>
+    </group>
+</menu>
